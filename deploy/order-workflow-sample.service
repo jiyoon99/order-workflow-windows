@@ -5,11 +5,11 @@ Wants=network-online.target
 
 [Service]
 Type=simple
-User=zion
-Group=zion
-WorkingDirectory=/opt/order-workflow-sample
+User=order-workflow
+Group=order-workflow
+WorkingDirectory=/opt/order-workflow
 Environment=PORT=3000
-ExecStart=/usr/bin/python3 /opt/order-workflow-sample/src/server.py
+ExecStart=/usr/bin/python3 /opt/order-workflow/src/server.py
 Restart=on-failure
 RestartSec=3
 
