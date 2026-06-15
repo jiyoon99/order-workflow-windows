@@ -1,0 +1,17 @@
+[Unit]
+Description=Order Workflow
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=zion
+Group=zion
+WorkingDirectory=/opt/order-workflow-sample
+Environment=PORT=3000
+ExecStart=/usr/bin/python3 /opt/order-workflow-sample/src/server.py
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
